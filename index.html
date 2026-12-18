@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luciana Monteiro Beauty Place: proposta de página</title>
+  <meta name="description" content="Proposta de página para o salão Luciana Monteiro Beauty Place, em Fortaleza. Não é o site oficial.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Proposta de página: Luciana Monteiro Beauty Place">
+  <meta property="og:description" content="Proposta feita pela Glow Pages, não é o site oficial do salão.">
+  <meta name="theme-color" content="#f8f3ee">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <p class="aviso">Proposta de página feita pela Glow Pages para o salão. Não é o site oficial.</p>
+    <nav class="barra container" aria-label="Principal">
+      <a class="marca" href="#conteudo">Luciana Monteiro <span>beauty place</span></a>
+      <ul class="menu">
+        <li><a href="#horario">Horário</a></li>
+        <li><a href="#tons">Tons</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+      </ul>
+      <a class="btn btn--primario btn--barra" href="#agendar">Agendar</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="abertura container" aria-labelledby="titulo">
+      <div class="abertura__texto">
+        <h1 id="titulo">O corte certo realça seus traços.</h1>
+        <p class="lead">Salão no Luciano Cavalcante, em Fortaleza, há 18 anos cuidando de você.</p>
+        <div class="acoes">
+          <a class="btn btn--primario" href="#agendar">Agendar</a>
+          <a class="btn btn--secundario" href="#tons">Ver os tons</a>
+        </div>
+      </div>
+      <figure class="abertura__foto">
+        <span class="halo" aria-hidden="true"></span>
+        <div class="quadro">
+        <span class="moldura-ouro" aria-hidden="true"></span>
+        <div class="moldura"><img src="fotos/loiro-dourado.webp" width="480" height="640" alt="Cabelo longo loiro dourado com ondas, visto de costas, no salão."></div>
+        </div>
+        <figcaption class="miudo">Loiro dourado, feito no salão</figcaption>
+      </figure>
+    </section>
+
+    <section class="horario" id="horario" aria-labelledby="titulo-horario">
+      <div class="container horario__grade">
+        <h2 id="titulo-horario" data-revelar>Terça a sábado, no Luciano Cavalcante.</h2>
+        <dl class="ficha" data-revelar>
+          <div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div>
+          <div><dt>Sábado</dt><dd>8h às 19h</dd></div>
+          <div><dt>Em dezembro</dt><dd>Também às segundas</dd></div>
+          <div><dt>Endereço</dt><dd>R. Reverendo Bolívar Pinto Bandeira, 154, Luciano Cavalcante, Fortaleza</dd></div>
+        </dl>
+        <a class="link-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Reverendo+Bolivar+Pinto+Bandeira+154+Luciano+Cavalcante+Fortaleza" target="_blank" rel="noopener">Abrir o endereço no mapa</a>
+      </div>
+    </section>
+
+    <section class="tons container" id="tons" aria-labelledby="titulo-tons">
+      <div class="aura" aria-hidden="true">
+        <span data-aura="castanho-liso" class="ativa" style="--cor: var(--tom-1)"></span>
+        <span data-aura="ruivo-acobreado" style="--cor: var(--tom-2)"></span>
+        <span data-aura="castanho-com-mechas" style="--cor: var(--tom-3)"></span>
+        <span data-aura="loiro-com-mechas" style="--cor: var(--tom-4)"></span>
+      </div>
+      <div class="tons__painel">
+        <h2 id="titulo-tons">Do castanho ao loiro.</h2>
+        <p>Trabalhos do salão, do jeito que saíram no Instagram. Toque num tom para ver.</p>
+        <ol class="cartela" aria-label="Tons">
+          <li><button type="button" data-tom="castanho-liso" aria-current="true"><span class="amostra" style="--tom: var(--tom-1)"></span>Castanho liso</button></li>
+          <li><button type="button" data-tom="ruivo-acobreado"><span class="amostra" style="--tom: var(--tom-2)"></span>Ruivo acobreado</button></li>
+          <li><button type="button" data-tom="castanho-com-mechas"><span class="amostra" style="--tom: var(--tom-3)"></span>Castanho com mechas</button></li>
+          <li><button type="button" data-tom="loiro-com-mechas"><span class="amostra" style="--tom: var(--tom-4)"></span>Loiro com mechas</button></li>
+        </ol>
+        <a class="btn btn--primario" href="#agendar" data-referencia>Agendar com este tom</a>
+      </div>
+      <div class="tons__fotos">
+        <figure id="castanho-liso"><div class="foto"><img src="fotos/castanho-liso.webp" width="360" height="480" loading="lazy" alt="Cabelo castanho, longo e liso, visto de costas."></div><figcaption class="miudo">Castanho liso</figcaption></figure>
+        <figure id="ruivo-acobreado"><div class="foto"><img src="fotos/ruivo-acobreado.webp" width="360" height="480" loading="lazy" alt="Cabelo ruivo acobreado com ondas, visto de costas, no salão."></div><figcaption class="miudo">Ruivo acobreado</figcaption></figure>
+        <figure id="castanho-com-mechas"><div class="foto"><img src="fotos/castanho-com-mechas.webp" width="480" height="640" loading="lazy" alt="Cabelo castanho com mechas claras e ondas, visto de costas."></div><figcaption class="miudo">Castanho com mechas</figcaption></figure>
+        <figure id="loiro-com-mechas"><div class="foto"><img src="fotos/loiro-com-mechas.webp" width="480" height="640" loading="lazy" alt="Cabelo loiro com mechas e ondas largas, visto de costas, no salão."></div><figcaption class="miudo">Loiro com mechas</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="servicos container" id="servicos" aria-labelledby="titulo-servicos">
+      <h2 id="titulo-servicos" data-revelar>O que a gente faz.</h2>
+      <ul class="lista-servicos" data-revelar>
+        <li data-foto="fotos/corte-curto.webp"><h3>Cortes</h3><p>O corte certo traz leveza e acompanha o seu rosto.</p><a href="#agendar" data-servico="Corte">Agendar corte</a></li>
+        <li data-foto="fotos/loiro-com-mechas.webp"><h3>Loiro e mechas</h3><p>Cabelo iluminado, com movimento e brilho.</p><a href="#agendar" data-servico="Loiro e mechas">Agendar loiro</a></li>
+        <li data-foto="fotos/castanho-com-mechas.webp"><h3>Escova e finalização</h3><p>Ondas e acabamento para sair pronta.</p><a href="#agendar" data-servico="Escova e finalização">Agendar escova</a></li>
+        <li data-foto="fotos/trancas-e-ondas.webp"><h3>Tranças</h3><p>Tranças finas que entram junto com as ondas.</p><a href="#agendar" data-servico="Tranças">Agendar tranças</a></li>
+        <li><h3>Unhas</h3><p>Unhas feitas no próprio salão.</p><a href="#agendar" data-servico="Unhas">Agendar unhas</a></li>
+      </ul>
+      <p class="miudo nota-valores">Valores e tempo de cada serviço: pergunte pelo WhatsApp.</p>
+    </section>
+
+    <section class="salao" aria-labelledby="titulo-salao">
+      <div class="container salao__grade">
+        <div class="salao__texto" data-revelar>
+          <h2 id="titulo-salao" class="acende">Há 18 anos cuidando da beleza e do bem-estar.</h2>
+          <p>Vai ser um prazer te receber.</p>
+        </div>
+        <figure class="salao__foto" data-revelar><div class="foto"><img src="fotos/atendimento.webp" width="361" height="581" loading="lazy" alt="Profissional do salão fazendo o cabelo de uma cliente, que está de costas."></div>
+          <figcaption class="miudo">Atendimento no salão</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="agenda container" id="agendar" aria-labelledby="titulo-agenda">
+      <div class="agenda__form" data-revelar>
+        <h2 id="titulo-agenda">Agendar seu horário.</h2>
+        <form id="form-agenda" data-whatsapp="5585992387700" novalidate>
+          <label class="campo" for="nome">Seu nome
+            <input id="nome" name="nome" autocomplete="given-name" required maxlength="40">
+          </label>
+          <p class="erro" id="erro-nome" role="alert" hidden>Escreva seu nome para a gente saber quem é.</p>
+          <fieldset class="opcoes">
+            <legend>O que você quer fazer</legend>
+            <label><input type="radio" name="servico" value="Corte" checked> Corte</label>
+            <label><input type="radio" name="servico" value="Loiro e mechas"> Loiro e mechas</label>
+            <label><input type="radio" name="servico" value="Escova e finalização"> Escova e finalização</label>
+            <label><input type="radio" name="servico" value="Tranças"> Tranças</label>
+            <label><input type="radio" name="servico" value="Unhas"> Unhas</label>
+          </fieldset>
+          <div class="linha">
+            <label class="campo" for="dia">Melhor dia
+              <select id="dia" name="dia">
+                <option>Terça</option><option>Quarta</option><option>Quinta</option><option>Sexta</option><option>Sábado</option>
+              </select>
+            </label>
+            <label class="campo" for="periodo">Período
+              <select id="periodo" name="periodo">
+                <option value="manhã">Manhã (a partir das 9h)</option>
+                <option value="tarde">Tarde (até as 19h)</option>
+              </select>
+            </label>
+          </div>
+          <p class="miudo">Não precisa mandar foto nem dados de saúde aqui. A conversa continua no WhatsApp.</p>
+          <button class="btn btn--primario" type="submit">Agendar pelo WhatsApp</button>
+        </form>
+        <noscript><p><a class="btn btn--primario" href="https://wa.me/5585992387700?text=Quero%20agendar!!">Agendar pelo WhatsApp</a></p></noscript>
+      </div>
+      <div class="agenda__lado" data-revelar>
+        <div class="balao" aria-live="polite">
+          <p class="miudo">Sua mensagem <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span></p>
+          <p id="previa">Olá! Quero agendar!! Meu nome é (seu nome). Quero fazer: corte. Melhor dia: terça, de manhã.</p>
+        </div>
+        <figure class="agenda__foto"><div class="foto"><img src="fotos/trancas-e-ondas.webp" width="361" height="560" loading="lazy" alt="Cabelo castanho com tranças finas e ondas, visto de costas."></div>
+          <figcaption class="miudo">Tranças e ondas</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p class="rodape__marca">Luciana Monteiro</p>
+      <div class="rodape__colunas" data-revelar>
+        <div><h3>Endereço</h3><p>R. Reverendo Bolívar Pinto Bandeira, 154<br>Luciano Cavalcante, Fortaleza</p></div>
+        <div><h3>Horário</h3><p>Terça a sexta, 9h às 19h<br>Sábado, 8h às 19h</p></div>
+        <div><h3>Contato</h3><p><a href="https://wa.me/5585992387700?text=Quero%20agendar!!">WhatsApp (85) 99238-7700</a><br><a href="https://www.instagram.com/lumonteirobp/">Instagram @lumonteirobp</a></p></div>
+        <div><h3>Sobre esta página</h3><p>Proposta da Glow Pages, não é o site oficial. Fotos do Instagram do salão, usadas só nesta proposta.</p></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
